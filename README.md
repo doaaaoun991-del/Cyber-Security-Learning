@@ -1,9 +1,10 @@
-# Cybersecurity Learning Portfolio
+# Doaa Aoun: Cybersecurity Learning Portfolio
 
-Computer Science student at Damanhour University, building a practical foundation in defensive cybersecurity (SOC and network security).
+Computer Science student at Damanhour University (expected graduation: 2029), building a practical foundation in defensive cybersecurity (SOC and network security).
 This repository shows what I learn and the hands-on work I complete.
 
 **Looking for:** internship opportunities in SOC and network security.
+**Location:** Based in Egypt. Open to remote and on-site internships.
 
 ## Skills
 
@@ -15,7 +16,6 @@ A level is claimed only when I can show evidence for it.
 | Linux command line | Learning | [linux](linux/) |
 | C++, Java and object-oriented programming | Practiced | University coursework |
 | Databases (SQL) | Learning | University coursework, in progress |
-| Python | Planned | Not started yet |
 
 **Learning** means developing the skill with guidance. **Practiced** means I completed hands-on practice and can explain the steps and result.
 
@@ -42,7 +42,7 @@ No certifications earned yet. They are added here only after I receive them.
 
 - **Dec 2026:** finish CCNA Switching and Security, and the Linux course
 - **Early 2027:** publish Linux notes and write up the CCNA labs
-- **Spring 2027:** SIEM and log analysis, and a first small Python project
+- **Spring 2027:** SIEM and log analysis
 - **Summer 2027:** apply for internships
 
 ## How I work
