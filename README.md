@@ -5,6 +5,7 @@ This repository shows what I learn and the hands-on work I complete.
 
 **Looking for:** internship opportunities in SOC and network security.
 **Location:** Based in Egypt. Open to remote and on-site internships.
+**LinkedIn:** [linkedin.com/in/doaa-aoun-6a53b337b](https://www.linkedin.com/in/doaa-aoun-6a53b337b)
 
 ## Skills
 
