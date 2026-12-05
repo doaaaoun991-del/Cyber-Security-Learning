@@ -1,48 +1,52 @@
 # Cybersecurity Learning Portfolio
 
-Computer Science student at Damanhour University, building a practical foundation in **defensive cybersecurity** (SOC and network security).
-This repository documents what I learn and the hands-on work I complete. Every skill below has an honest level and links to its evidence.
+Computer Science student at Damanhour University, building a practical foundation in defensive cybersecurity (SOC and network security).
+This repository shows what I learn and the hands-on work I complete.
 
 **Looking for:** internship opportunities in SOC and network security.
 
-## Currently working on
+## Skills
 
-- CCNA track: Switching and Security
-- Linux command line: finishing a course and practicing hands-on
-
-## Repository map
-
-| Section | What it contains | Status |
-|---|---|---|
-| [networking](networking/) | CCNA course status and Packet Tracer lab write-ups | In progress |
-| [linux](linux/) | Command-line practice and solved challenges | In progress |
-| [soc-blue-team](soc-blue-team/) | Log analysis, alert triage, incident reports, SIEM work | Planned |
-| [programming](programming/) | Scripts and tools, with Python for security tasks | Planned |
-| [projects](projects/) | Finished, documented projects | Planned |
-| [notes](notes/) | Short study notes in my own words | Planned |
-| [certifications](certifications/) | Courses and certificates, with verification links | Active |
-| [ROADMAP.md](ROADMAP.md) | Dated learning plan | Active |
-| [templates](templates/) | The formats I use for labs, projects and incident reports | Active |
-
-## Skills and evidence
-
-A level is claimed only when I can back it with evidence.
+A level is claimed only when I can show evidence for it.
 
 | Skill | Level | Evidence |
 |---|---|---|
-| Networking fundamentals (CCNA) | Learning | [networking](networking/) |
+| Networking (CCNA) | Learning | [networking](networking/) |
 | Linux command line | Learning | [linux](linux/) |
-| C++ | Practiced | University coursework |
-| Java | Practiced | University coursework |
-| Object-oriented programming (C++ and Java) | Practiced | University coursework |
+| C++, Java and object-oriented programming | Practiced | University coursework |
 | Databases (SQL) | Learning | University coursework, in progress |
 | Python | Planned | Not started yet |
 
-- **Learning:** developing the skill, usually with guidance or references.
-- **Practiced:** completed hands-on practice and can explain the steps and result.
+**Learning** means developing the skill with guidance. **Practiced** means I completed hands-on practice and can explain the steps and result.
+
+## Contents
+
+- [networking](networking/): CCNA labs, with write-ups
+- [linux](linux/): command-line practice and notes
+- [projects](projects/): finished, documented projects
+- [templates](templates/): the formats I use for write-ups
+
+## Courses
+
+| Course | Status |
+|---|---|
+| CCNA: Introduction to Networks | Completed |
+| CCNA: Switching | In progress |
+| CCNA: Security | In progress |
+| Linux (Arabic course, about 6.5 hours) | Finishing |
+| Red Hat Linux, part 1 | Completed |
+
+No certifications earned yet. They are added here only after I receive them.
+
+## Plan
+
+- **Dec 2026:** finish CCNA Switching and Security, and the Linux course
+- **Early 2027:** publish Linux notes and write up the CCNA labs
+- **Spring 2027:** SIEM and log analysis, and a first small Python project
+- **Summer 2027:** apply for internships
 
 ## How I work
 
-- Every lab write-up shows the objective, my own topology, the key commands, **verification that proves the result**, and any problem I hit and how I fixed it.
-- I write in my own words. Original course files and material (for example, Cisco Packet Tracer activity files) are not published here.
-- All practice happens in lab environments or on systems I own or am authorized to test. No real targets, no real credentials, no secrets in this repository.
+- Every write-up shows the objective, my own topology, the key commands, the verification that proves the result, and any problem I fixed.
+- Everything is in my own words. Original course files are not published here.
+- I practice only in lab environments or on systems I own or am authorized to test. No secrets or real data are stored here.

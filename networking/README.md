@@ -1,24 +1,13 @@
 # Networking
 
-CCNA track through NTI (Cisco Networking Academy curriculum).
+CCNA labs completed with Cisco Packet Tracer. Each write-up follows the [lab template](../templates/lab-writeup.md).
 
-## Course status
-
-| Course | Status |
-|---|---|
-| Introduction to Networks | Completed |
-| Switching | In progress |
-| Security | In progress |
-
-## Labs (Cisco Packet Tracer)
-
-| Lab | Topic | Status |
+| Lab | Topic | Write-up |
 |---|---|---|
-| 2.7.6 Implement Basic Connectivity | Basic connectivity between devices | Completed |
-| 2.9.1 Basic Switch and End Device Configuration | Switch and end-device configuration | Completed |
-| 3.5.5 Investigate the TCP/IP and OSI Models in Action | TCP/IP and OSI models | Completed |
-| 4.6.5 Connect a Wired and Wireless LAN | Wired and wireless LAN | Completed |
-| 4.7.1 Connect the Physical Layer | Physical layer connections | Completed |
+| 2.7.6 Implement Basic Connectivity | Basic connectivity between devices | Soon |
+| 2.9.1 Basic Switch and End Device Configuration | Switch and end-device configuration | Soon |
+| 3.5.5 Investigate the TCP/IP and OSI Models in Action | TCP/IP and OSI models | Soon |
+| 4.6.5 Connect a Wired and Wireless LAN | Wired and wireless LAN | Soon |
+| 4.7.1 Connect the Physical Layer | Physical layer connections | Soon |
 
-Detailed write-ups follow the [lab template](../templates/lab-writeup.md) and are added to this folder as they are completed.
-Original `.pkt` and `.pka` files are course material and are intentionally not published.
+Original `.pkt` and `.pka` files are course material and are not published.
