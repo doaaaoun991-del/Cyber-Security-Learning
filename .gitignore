@@ -1,0 +1,8 @@
+# Course lab files are not published
+*.pkt
+*.pka
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
