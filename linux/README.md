@@ -10,6 +10,6 @@ Command-line practice for security work.
 
 | File | Topic |
 |---|---|
-| Added as I finish each topic | |
+| [users-groups-permissions.md](users-groups-permissions.md) | Users, groups, ownership, permissions, sudo |
 
 Each topic is one file. Each challenge in it has the task, my commands, a short explanation, and the output that proves it worked.
