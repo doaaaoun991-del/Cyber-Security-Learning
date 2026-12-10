@@ -97,6 +97,8 @@ $ cat /srv/reports/q4-report.txt
 cat: /srv/reports/q4-report.txt: Permission denied
 ```
 
+![Terminal showing the final directory modes and the access-denied result for an unrelated account](images/users-groups-permissions-final-state.png)
+
 **Not yet verified:** the per-user tests (bob can write in `/srv/project` but cannot read the report; carol can read the report but cannot write in `/srv/reports`; alice can use `sudo` and bob cannot), and a final `ls -l` of the report file. I will add them to this write-up when I run them.
 
 ## Problems and fixes
