@@ -1,28 +1,14 @@
 # University Network (CCNA project, Cisco Packet Tracer)
 
-A small two-campus network for a university: staff and students are separated, both campuses reach one web server, and both have Wi-Fi managed by a wireless controller. I built it with step-by-step guidance from an AI assistant (Claude).
+A small two-campus network for a university: staff and students are separated, both campuses reach one web server, and both have Wi-Fi managed by a wireless controller.
 
 ## Topology
 
-```mermaid
-graph TD
-  ISP --- R1
-  R1 --- R2
-  R1 --- R3
-  R2 --- R3
-  R2 --- SW1
-  SW1 --- Server
-  SW1 --- WLC1
-  SW1 ===|EtherChannel| SW2
-  SW1 ===|EtherChannel| SW3
-  SW2 --- A[PC0-PC2, AP1, AP2]
-  SW3 --- B[PC3-PC5, AP3, AP4]
-  R3 --- SW4
-  SW4 --- WLC2
-  SW4 --- C[PC6, PC7, AP5]
-  SW4 --- SW5
-  SW5 --- E[PC8, PC9, AP6]
-```
+![Full network topology](images/topology.png)
+
+![Routers and both campuses](images/topology-routers.png)
+
+![Switches, access points and Wi-Fi laptops](images/topology-access.png)
 
 Six laptops connect over Wi-Fi: four in the main campus and two in the second campus. `ISP` is an extra router that stands in for the internet.
 
@@ -48,15 +34,6 @@ Six laptops connect over Wi-Fi: four in the main campus and two in the second ca
 - One wireless controller per campus with lightweight access points and WPA2-PSK
 - IPv6 with SLAAC on VLAN 10
 - Port security on one PC port, and unused switch ports shut down
-
-## Key commands for checking
-
-```
-show etherchannel summary
-show ip interface brief
-show ipv6 interface brief
-show running-config
-```
 
 ## Results
 
@@ -86,7 +63,3 @@ show running-config
 ## Known limitation
 
 The project asks for each laptop to use a different access point. I could not achieve this: several laptops associate with the same one. Turning access points off and on did not give a stable result, and Packet Tracer gave me no direct way to choose the access point for a laptop.
-
-## What I learned
-
-Check the physical ports before writing configuration, and verify each stage before starting the next one.
