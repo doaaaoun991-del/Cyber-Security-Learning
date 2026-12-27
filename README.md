@@ -13,7 +13,7 @@ A level is claimed only when I can show evidence for it.
 
 | Skill | Level | Evidence |
 |---|---|---|
-| Networking (CCNA) | Learning | [networking](networking/) |
+| Networking (CCNA) | Learning | [networking](networking/), [University Network project](projects/university-network/) |
 | Linux command line | Learning | [linux](linux/) |
 | C++, Java and object-oriented programming | Practiced | University coursework |
 | Databases (SQL) | Learning | University coursework, in progress |
