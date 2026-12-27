@@ -2,7 +2,7 @@
 
 A small two-campus network for a university: staff and students are separated, both campuses reach one web server, and both have Wi-Fi managed by a wireless controller.
 
-**Tool:** Cisco Packet Tracer 9.0.1
+**Tool:** Cisco Packet Tracer 9.0.1. **Network file:** [university-network.pkt](university-network.pkt) (passwords in it are lab-only)
 
 ## About this project
 

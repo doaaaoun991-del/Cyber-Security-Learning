@@ -6,3 +6,6 @@
 .DS_Store
 Thumbs.db
 .vscode/
+
+# My own project files are published
+!projects/**/*.pkt
