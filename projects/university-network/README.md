@@ -2,6 +2,8 @@
 
 A small two-campus network for a university: staff and students are separated, both campuses reach one web server, and both have Wi-Fi managed by a wireless controller.
 
+**Tool:** Cisco Packet Tracer 9.0.1
+
 ## About this project
 
 This was my first time building a network of this size. It was challenging and I ran into several problems along the way. I used Claude, an AI assistant, for guidance on the plan, configuration and troubleshooting, then built and tested the network in Packet Tracer. The problems, their fixes and the one limitation that remains are documented below.
